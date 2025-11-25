@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + React + TS</title>
+    <script>
+      (function () {
+        const currentTheme = localStorage.getItem("theme") ?? "light";
+        document.documentElement.classList.add(
+          `theme-preloader-${currentTheme}`
+        ); // Добавляем класс к тегу <html>
+        if (currentTheme === "dark") {
+          document.documentElement.classList.add(`dark`); // Добавляем класс к тегу <html>
+        }
+      })();
+    </script>
+    <style>
+      /* Стили для прелоудера */
+      #preloader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        transition: opacity 0.5s ease-out, visibility 0.5s ease-out; /* Добавили transition для visibility */
+        opacity: 1;
+        visibility: visible;
+      }
+
+      /* Стили для SVG-спиннера */
+      .loader-spinner {
+        /* Эти классы уже есть в вашем SVG, но можно добавить/переопределить */
+        width: 80px; /* `w-20` в TailwindCSS обычно 80px */
+        height: 80px; /* `h-20` в TailwindCSS обычно 80px */
+        animation: spin 1s linear infinite; /* `animate-spin` в Tailwind */
+      }
+
+      /* Переопределяем цвета SVG в зависимости от темы */
+      /* Для светлой темы (по умолчанию) */
+      .loader-spinner {
+        stroke: #333333; /* `text-gray-900` */
+      }
+      /* .hidden-preloader {
+        opacity: 0;
+        visibility: hidden;
+      } */
+
+      /* Для темной темы */
+      html.theme-preloader-dark .loader-spinner {
+        stroke: #f5f5f5; /* `text-gray-50` */
+      }
+
+      html.theme-preloader-light {
+        background-color: oklch(1 0 0);
+      }
+      html.theme-preloader-dark {
+        background-color: oklch(0.145 0 0);
+      }
+
+      /* Анимация вращения */
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="preloader" class="preloader-base">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="loader-spinner"
+        aria-hidden="true"
+      >
+        <path d="M21 12a9 9 0 1 1-6.219-8.56"></path>
+      </svg>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

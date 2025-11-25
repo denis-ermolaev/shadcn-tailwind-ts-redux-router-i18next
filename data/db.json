@@ -1,0 +1,140 @@
+{
+  "users": [
+    {
+      "id": "usr_001",
+      "login": "admin",
+      "password": "admin",
+      "firstName": "Иван",
+      "lastName": "Иванов",
+      "email": "ivan.ivanov@example.com",
+      "role": "администратор",
+      "status": "активен",
+      "lastLogin": "2023-10-26T10:30:00Z"
+    },
+    {
+      "login": "avgbfbsdgb",
+      "password": "12345678",
+      "firstName": "Анна",
+      "lastName": "Попова",
+      "email": "maria.popova@example.com",
+      "role": "редактор",
+      "status": "активен",
+      "lastLogin": "2025-07-27T10:20:00.000Z",
+      "id": "usr_002"
+    },
+    {
+      "login": "Iskgkbs",
+      "password": "asdfghjkl",
+      "firstName": "Петр",
+      "lastName": "Сидоров",
+      "email": "petr.sidorov@example.com",
+      "role": "редактор",
+      "status": "диактивирован",
+      "lastLogin": "2023-10-20T09:00:00.000Z",
+      "id": "usr_003"
+    },
+    {
+      "id": "usr_004",
+      "login": "MyLogin",
+      "password": "asdghjk",
+      "firstName": "Анна",
+      "lastName": "Кузнецова",
+      "email": "anna.kuznetsova@example.com",
+      "role": "пользователь",
+      "status": "активен",
+      "lastLogin": "2023-10-26T08:45:00Z"
+    },
+    {
+      "id": "usr_005",
+      "login": "strict",
+      "password": "jkbsjv982VJHdfvdf",
+      "firstName": "Сергей",
+      "lastName": "Смирнов",
+      "email": "sergey.smirnov@example.com",
+      "role": "пользователь",
+      "status": "заблокирован",
+      "lastLogin": "2023-10-15T11:00:00Z"
+    },
+    {
+      "id": "6013",
+      "login": "millennium",
+      "password": "12345467890"
+    },
+    {
+      "login": "dfv",
+      "password": "123456789",
+      "firstName": "Случайное",
+      "lastName": "Случайное",
+      "email": "sdbgb@zgbz.gb",
+      "role": "пользователь",
+      "status": "активен",
+      "lastLogin": "2025-07-30T00:00:00.000Z",
+      "id": "fc37"
+    },
+    {
+      "login": "test2",
+      "password": "test2232",
+      "firstName": "Тестовое имя",
+      "lastName": "Тестовое имя",
+      "email": "gskjgbkjs@jng.com",
+      "role": "администратор",
+      "status": "активен",
+      "lastLogin": "2025-07-25T22:00:00.000Z",
+      "id": "0a62"
+    },
+    {
+      "id": "6516",
+      "login": "vikaiuiuiuiuiuiuiuiu",
+      "password": "ыыыыыыыыыы"
+    }
+  ],
+  "products": [
+    {
+      "id": "prd_101",
+      "name": "Ноутбук Pro",
+      "category": "Электроника",
+      "price": 1200,
+      "stock": 50,
+      "status": "в наличии"
+    },
+    {
+      "id": "prd_102",
+      "name": "Смартфон Ultra",
+      "category": "Электроника",
+      "price": 800,
+      "stock": 200,
+      "status": "в наличии"
+    },
+    {
+      "id": "prd_103",
+      "name": "Беспроводные наушники",
+      "category": "Аксессуары",
+      "price": 150,
+      "stock": 0,
+      "status": "нет в наличии"
+    },
+    {
+      "id": "prd_104",
+      "name": "Механическая клавиатура",
+      "category": "Компьютерная периферия",
+      "price": 100,
+      "stock": 75,
+      "status": "в наличии"
+    },
+    {
+      "id": "prd_105",
+      "name": "Игровой монитор 27 дюймов",
+      "category": "Электроника",
+      "price": 450,
+      "stock": 30,
+      "status": "в наличии"
+    }
+  ],
+  "dashboardStats": {
+    "totalUsers": 5,
+    "activeUsers": 3,
+    "totalProducts": 5,
+    "productsInStock": 4,
+    "revenueLastMonth": 152345.67
+  }
+}

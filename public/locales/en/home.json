@@ -1,0 +1,34 @@
+{
+  "projectName": "Project: \"Test admin dashboard\"",
+  "projectStatus": "Status: In progress",
+  "projectDescription": "Goal — create an ultra‑responsive and intuitive user experience, while trialing new technologies on a minimal example before building something large and complex.",
+  "goals": {
+    "title": "Primary development goals",
+    "paragraph": "This project integrates cutting‑edge frontend technologies to demonstrate their efficiency and flexibility. We focus on improving performance and modularity of components, with special attention to responsiveness and cross‑browser compatibility.",
+    "items": {
+      "migration": "Migration to Tailwind CSS: Unified styling system to speed up development.",
+      "shadcn": "Shadcn/ui integration: Use ready‑made components for UI consistency.",
+      "performance": "Performance optimization: Reduce load and render time via lazy‑loading components.",
+      "state": "State management and easier development: Redux, React Router, Formik, Zod."
+    }
+  },
+  "stack": {
+    "title": "Tech stack",
+    "frontend": {
+      "label": "Frontend:",
+      "value": "TypeScript, React, Router, Tailwind CSS, shadcn/ui, Formik, Zod, Recharts, Axios."
+    },
+    "state": { "label": "State Management:" },
+    "testing": { "label": "Testing:", "value": "" },
+    "cicd": { "label": "CI/CD:", "value": "" }
+  },
+  "quote": {
+    "text": "Quality UI is not just beauty; it's efficiency and comfort for the user. Our approach lets us create such interfaces with minimal effort.",
+    "author": "Development Team"
+  },
+  "actions": {
+    "goToProject": "Open project",
+    "edit": "Edit settings",
+    "archive": "Archive"
+  }
+}
