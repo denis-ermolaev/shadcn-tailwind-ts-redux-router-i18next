@@ -8,6 +8,11 @@ import ruHome from "./locales/ru/home.json";
 
 export const defaultNS = "common" as const;
 const language = localStorage.getItem("language") ?? "ru";
+// let language: string | null = localStorage.getItem("language");
+// if (language === null){
+//   language = "ru";
+//   localStorage.setItem("language", "ru");
+// }
 
 export const resources = {
   en: {
@@ -18,7 +23,7 @@ export const resources = {
     common: ruCommon,
     home: ruHome,
   },
-} as const; // <‑‑ «замораживает» объект и превращает строки в литералы
+} as const;
 
 i18n.use(initReactI18next).init({
   lng: language,
@@ -32,11 +37,8 @@ i18n.use(initReactI18next).init({
 export default i18n;
 
 declare module "i18next" {
-  // расширяем встроенный интерфейс
   interface CustomTypeOptions {
-    // какой namespace будет «по умолчанию»
     defaultNS: typeof defaultNS;
-    // какие ключи доступны в принципе
-    resources: (typeof resources)["en"]; // ⚠️ flatten по языку!
+    resources: (typeof resources)["en"];
   }
 }

@@ -8,7 +8,7 @@ export interface settingsState {
 
 const initialState: settingsState = {
   currentTheme: (localStorage.getItem("theme") as "light" | "dark") || "light",
-  language: localStorage.getItem("language") as "ru" | "en",
+  language: (localStorage.getItem("language") ?? "ru") as "ru" | "en",
 };
 
 const settingsSlice = createSlice({

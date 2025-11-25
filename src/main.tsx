@@ -11,11 +11,6 @@ import { Loading } from "./components/Loading/Loading.tsx";
 const hidePreloader = () => {
   const preloader = document.getElementById("preloader");
   if (preloader) {
-    // Добавляем класс 'hidden' для запуска CSS-анимации скрытия
-    // preloader.classList.add("hidden-preloader");
-
-    // Удаляем элемент из DOM только после завершения анимации скрытия
-    // 'once: true' гарантирует, что слушатель будет вызван только один раз
     preloader.remove();
   }
 };
@@ -32,5 +27,5 @@ createRoot(document.getElementById("root")!).render(
   </StrictMode>
 );
 
-// setTimeout(hidePreloader, 100);
+// В index.html есть спиннер, здесь мы его удаляем
 hidePreloader();
