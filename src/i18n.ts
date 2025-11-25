@@ -1,10 +1,10 @@
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
 
-import enCommon from "../public/locales/en/common.json";
-import enHome from "../public/locales/en/home.json";
-import ruCommon from "../public/locales/ru/common.json";
-import ruHome from "../public/locales/ru/home.json";
+import enCommon from "./locales/en/common.json";
+import enHome from "./locales/en/home.json";
+import ruCommon from "./locales/ru/common.json";
+import ruHome from "./locales/ru/home.json";
 
 export const defaultNS = "common" as const;
 const language = localStorage.getItem("language") ?? "ru";
